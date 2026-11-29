@@ -31,4 +31,4 @@ The Tableau packaged workbook (.twbx) is available in this repository.
 3. Open the downloaded workbook.
 
 ## Author
-Your Name
+Yash Pujare
